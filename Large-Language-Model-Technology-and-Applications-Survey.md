@@ -5,7 +5,7 @@
 
 <table>
 <tr>
-    <td>大模型方向</td>
+    <td>方向</td>
     <td>子方向</td>
     <td>主题</td>
     <td width=600>分析点评</td>

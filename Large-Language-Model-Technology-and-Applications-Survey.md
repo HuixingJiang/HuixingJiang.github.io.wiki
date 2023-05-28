@@ -29,8 +29,14 @@
     <td>分析点评</td>
     <td>参考资料</td>
 </tr>
+
 <tr>
-    <td rowspan="2">核心技术</td>
+    <td rowspan="3">迁移学习</td>
+    <td>对比学习</td>
+    <td>分析点评</td>
+    <td>参考资料</td>
+</tr>
+<tr>
     <td>对比学习</td>
     <td>分析点评</td>
     <td>参考资料</td>

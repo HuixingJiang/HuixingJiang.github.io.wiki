@@ -58,7 +58,7 @@
 
 
 <tr> <!--应用技术 1 -->
-    <td rowspan="4">应用技术</td>
+    <td rowspan="2">应用技术</td>
     <td>toolFormer</td>
     <td>toolFormer</td>
     <td>toolFormer</td>
@@ -68,6 +68,20 @@
     <td>应用框架</td>
     <td>longchain</td>
     <td>longchain</td>
+</tr>
+
+
+<tr> <!--开源模型 1-->
+    <td rowspan="2">开源模型</td>
+    <td>通用</td>
+    <td>LLaMA</td>
+    <td>toolFormer</td>
+</tr>
+
+<tr> <!--开源模型 2-->
+    <td>领域</td>
+    <td>金融</td>
+    <td>金融</td>
 </tr>
 
 </table>

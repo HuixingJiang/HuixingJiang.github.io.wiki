@@ -12,7 +12,7 @@
     <td>参考资料</td>
 </tr>
 <tr>
-    <td rowspan="3">基座预训练</td>
+    <td rowspan="10">基座预训练</td>
     <td rowspan="2">网络结构</td>
     <td>GPT</td>
     <td>分析点评</td>

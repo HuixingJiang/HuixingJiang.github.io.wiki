@@ -7,6 +7,19 @@
 <tr>
     <td>方向</td>
     <td>子方向</td>
+    <td>主题</td>
+    <td>分析点评</td>
+    <td>参考资料</td>
+</tr>
+<tr>
+    <td rowspan="2">基座预训练</td>
+    <td rowspan="2">网络架构</td>
+    <td>GPT</td>
+    <td>分析点评</td>
+    <td>参考资料</td>
+</tr>
+<tr>
+    <td>UniLM</td>
     <td>分析点评</td>
     <td>参考资料</td>
 </tr>

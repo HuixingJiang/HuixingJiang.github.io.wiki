@@ -11,7 +11,7 @@
     <th width=600>分析点评</th>
 </tr>
 <tr> <!--基座预训练 1 -->
-    <td rowspan="4">基座预训练</td>
+    <td rowspan="7">基座预训练</td>
     <td>缘起</td>
     <td>Transformer</td>
     <td>《Attention is all your need》</td>
@@ -30,6 +30,21 @@
     <td>课程学习</td>
     <td>分析点评</td>
 </tr>
+
+<tr> <!--基座预训练 5 -->
+    <td rowspan="3">大模型训练</td>
+    <td>训练范式</td>
+    <td>数据并行、模型并行</td>
+</tr>
+<tr> <!--基座预训练 6 -->
+    <td>优化增强方法</td>
+    <td>ZeRO, Sharded DDP</td>
+</tr>
+<tr> <!--基座预训练 7 -->
+    <td>主流框架</td>
+    <td>DeepSpeed, ColossalAI, OneFlow, Megatron-LM, FairScale, ParallelFormers, Alpa, Hivemind, Mesh-Tensorflow</td>
+</tr>
+
 
 <tr> <!--指令精调 1 -->
     <td rowspan="4">指令精调</td>

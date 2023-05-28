@@ -4,12 +4,12 @@
 * LLM is all your need
 
 <table>
-<tr>
+<th>
     <td>方向</td>
     <td>子方向</td>
     <td>主题</td>
     <td width=600>分析点评</td>
-</tr>
+</th>
 <tr> <!--基座预训练 1 -->
     <td rowspan="4">基座预训练</td>
     <td>缘起</td>

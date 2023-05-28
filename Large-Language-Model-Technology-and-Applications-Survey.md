@@ -11,7 +11,7 @@
     <th width=600>分析点评</th>
 </tr>
 <tr> <!--基座预训练 1 -->
-    <td rowspan="7">基座预训练</td>
+    <td rowspan="8">基座预训练</td>
     <td>缘起</td>
     <td>Transformer</td>
     <td>《Attention is all your need》</td>

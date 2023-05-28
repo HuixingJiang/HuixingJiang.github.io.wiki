@@ -68,9 +68,7 @@
 
 # 开源LLM
 
-01
-
-Alpaca/LLaMA（Meta/Stanford）
+01 Alpaca/LLaMA（Meta/Stanford）
 
 斯坦福 Alpaca：一个遵循指令的 LLaMA 模型。
 
@@ -89,33 +87,41 @@ Demo：https://huggingface.co/spaces/tloen/alpaca-lora
 AlpacaGPT4-LoRA-7B-OpenLLaMA
 Hugging Face：https://huggingface.co/LLMs
 LLMs Models：https://huggingface.co/LLMs
+
 Baize
 Baize 是一个使用低秩适应（LoRA）进行微调的开源聊天模型。它利用了由 ChatGPT 自我对话产生的 100,000 个对话数据。同时，我们还使用了 Alpaca 的数据来提高其性能表现。目前已经发布了 7B、13B 和 30B 的模型。
 GitHub：https://github.com/project-baize/baize
 Paper：https://arxiv.org/pdf/2304.01196.pdf
+
 Cabrita
 一款葡萄牙语微调的指令型 LLaMA 模型。
 GitHub：https://github.com/22-hours/cabrita
+
 Chinese-LLaMA-Alpaca
 为了推动中文 NLP 社区大模型的开放研究，该项目开源了中文 LLaMA 模型和经过指令微调的 Alpaca 大型模型。这些模型在原始 LLaMA 的基础上，扩展了中文词汇表并使用中文数据进行二次预训练，从而进一步提高了对中文基本语义理解的能力。同时，中文 Alpaca 模型还进一步利用中文指令数据进行微调，明显提高了模型对指令理解和执行的能力。具体详情请参阅技术报告（崔、杨、姚，2023）。
 GitHub：https://github.com/ymcui/Chinese-LLaMA-Alpaca
 Chinese-Vicuna
 一款基于 LLaMA 的中文遵循指令模型。
 GitHub：https://github.com/Facico/Chinese-Vicuna
+
 GPT4-x-Alpaca
 GPT4-x-Alpaca 是一个经过 GPT4 对话与 GPTeacher 精细调整的 LLaMA 13B 模型。关于其训练和性能方面的资料相对较少。
 Hugging Face：https://huggingface.co/chavinlo/gpt4-x-alpaca
+
 gpt4-x-vicuna-13b
 作为基础模型，采用了 https://huggingface.co/eachadea/vicuna-13b-1.1。对 Teknium 的 GPTeacher 数据集、未发布的 Roleplay v2 数据集、GPT-4-LLM 数据集以及 Nous Research Instruct 数据集进行了微调。大约包含 180，000 条来自 GPT-4 的指令，已清除所有 OpenAI 审查 /“作为 AI 语言模型” 等相关内容。
 Hugging Face：https://huggingface.co/NousResearch/gpt4-x-vicuna-13b
+
 GPT4All
 这是一个训练助手式大语言模型的演示，基于 LLaMa，使用约 800k 个 GPT-3.5 Turbo 生成数据。
 GitHub：https://github.com/nomic-ai/gpt4all
 GitHub：https://github.com/nomic-ai/pyllamacpp
 Review：https://www.youtube.com/watch?v=GhRNIuTA2Z0
+
 GPTQ-for-LLaMA
 使用 GPTQ 对 LLaMA 进行 4 位量化。GPTQ 是 SOTA 的单次权重量化方法。
 GitHub：https://github.com/qwopqwop200/GPTQ-for-LLaMa
+
 Koala
 Koala 是基于 LLaMa 微调的语言模型。请查看下面 Blog，这篇文章介绍了下载、恢复 Koala 模型权重以及在本地运行 Koala 聊天机器人的过程。
 Blog：https://bair.berkeley.edu/blog/2023/04/03/koala/
@@ -127,12 +133,15 @@ llama.cpp
 使用纯 C/C++ 实现 LLaMa 模型的推理过程。
 GitHub：https://github.com/ggerganov/llama.cpp
 支持三种模型：LLaMA、Alpaca 和 GPT4All
+
 LLaMA-Adapter V2
 LLaMA-Adapter：https://arxiv.org/pdf/2303.16199.pdf 和 LLaMA-Adapter V2：https://arxiv.org/pdf/2304.15010.pdf 已经发布。
 GitHub：https://github.com/ZrrSkywalker/LLaMA-Adapter
+
 Lit-LLaMA ️
 LLaMA 独立实现，完全开源且遵循 Apache 2.0 许可证。这个实现是在 nanoGPT 的基础上构建的。
 GitHub：https://github.com/Lightning-AI/lit-llama
+
 OpenAlpaca
 这是 OpenAlpaca 项目的代码仓库，旨在基于 OpenLLaMA 构建并分享一个指令跟随模型。与 OpenLLaMA 一样，OpenAlpaca 采用 Apache 2.0 许可证进行授权。该仓库包含以下内容：
 用于微调模型的数据。  
@@ -140,18 +149,22 @@ OpenAlpaca
 微调模型的权重。  
 OpenAlpaca 的使用示例。
 GitHub：https://github.com/yxuansu/OpenAlpaca
+
 OpenBuddy：面向所有人的开放式多语言聊天机器人
 OpenBuddy 是一个功能强大的开源多语言聊天机器人模型，旨在为全球用户提供无缝的英语、中文和其他语言的会话 AI 和多语言支持。该模型基于 Facebook 的 LLAMA 模型构建，通过微调扩展了词汇表、增加了常用字符和改进了令牌嵌入。
 OpenBuddy 利用这些改进和多轮对话数据集提供了一个强大的模型，可以回答各种语言的问题并执行翻译任务。
 GitHub：https://github.com/OpenBuddy/OpenBuddy
+
 Pygmalion-7b
 Pygmalion 7B 是一个对话模型，基于 Meta 的 LLaMA-7B 模型构建。这是版本 1。使用 Pygmalion-6B-v8-pt4 数据集的一个子集对模型进行了微调，对于熟悉该项目的人而言，这一点很重要。
 Hugging Face：https://huggingface.co/PygmalionAI/pygmalion-7b
+
 StableVicuna
 我们自豪地介绍 StableVicuna，这是第一个通过强化学习从人类反馈中训练的大规模开源聊天机器人（RHLF）。StableVicuna 是 Vicuna v0 13b 的进一步指令微调和 RLHF 训练版本，而 Vicuna v0 13b 则是指令微调的 LLaMA 13b 模型。有兴趣的读者，可以阅读：https://vicuna.lmsys.org/
 网站：https://stability.ai/blog/stablevicuna-open-source-rlhf-chatbot
 Hugging Face：https://huggingface.co/spaces/CarperAI/StableVicuna
 Review：https://www.youtube.com/watch?v=m_xD0algP4k
+
 StackLLaMA
 这是一个在 Stack Exchange 上使用 RLHF 训练的 LLaMa 模型，使用了三种方法的组合：监督微调（SFT）、奖励 / 偏好建模（RM）和人类反馈的强化学习（RLHF），训练数据包括问题和答案。
 网站：https://huggingface.co/blog/stackllama
@@ -164,17 +177,21 @@ Hugging Face：https://huggingface.co/TheBloke/stable-vicuna-13B-GPTQ
 The Bloke’s WizardLM-7B-uncensored-GPTQ
 这些文件是 Eric Hartford “未经审查” 的 WizardLM 模型的 GPTQ 4 位模型文件，是使用 GPTQ-for-LLaMa 进行 4 位量化的结果。Eric 使用 WizardLM 方法对经过编辑的数据集进行了新的 7B 训练，该数据集删除了所有 “我很抱歉……” 类型的 ChatGPT 响应。
 Hugging Face：https://huggingface.co/TheBloke/WizardLM-7B-uncensored-GPTQ
+
 Vicuna（FastChat）
 一款开源聊天机器人，能达到 ChatGPT 90% 的能力。
 GitHub：https://github.com/lm-sys/FastChat
 Review：https://www.youtube.com/watch?v=4VByC2NpV30
+
 Vigogne
 这个代码仓库包含使用 Hugging Face 的 PEFT 库提供的低秩适应（LoRA）方法，复现了斯坦福大学 Alpaca 的法语版本的代码。除了 LoRA 技术之外，我们还使用 bitsandbytes 提供的 LLM.int8() 来将预训练语言模型（PLMs）量化为 int8。将这两种技术结合起来，使我们能够在单个消费级 GPU（如 RTX 4090）上微调 PLMs。
 GitHub：https://github.com/bofenghuang/vigogne
+
 WizardLM
 这是一个使用 Evol-Instruct 技术的指令跟随 LLM 模型，使得大型预训练语言模型能够遵循复杂的指令。
 GitHub：https://github.com/nlpxucan/WizardLM
 Review：https://www.youtube.com/watch?v=5IAxCL4dHWk
+
 #02
 
 BigCode StartCoder
@@ -185,6 +202,7 @@ BigCode 是一个开放的科学合作项目，旨在负责任地训练大语言
 
 网站：https://huggingface.co/bigcode
 Hugging Face：https://huggingface.co/spaces/bigcode/bigcode-playground
+
 #03
 
 BLOOM（BigScience）
@@ -200,6 +218,7 @@ GitHub：https://github.com/linhduongtuan/BLOOM-LORA
 Petals
 使用分布式的 176B 参数的 BLOOM 或 BLOOMZ 生成文本，并对其进行微调以适应自己的任务。
 GitHub：https://github.com/bigscience-workshop/petals
+
 #04
 
 Cerebras-GPT（Cerebras）
@@ -209,6 +228,7 @@ Cerebras-GPT（Cerebras）
 网站：https://www.cerebras.net/blog/cerebras-gpt-a-family-of-open-compute-efficient-large-language-models/
 Hugging Face：https://huggingface.co/cerebras
 Review：https://www.youtube.com/watch?v=9P3_Zw_1xpw
+
 #05
 
 Flamingo（Google/Deepmind）
@@ -223,6 +243,7 @@ GitHub：https://github.com/lucidrains/flamingo-pytorch
 OpenFlamingo
 欢迎使用我们的 DeepMind Flamingo 模型的开源版本！在这个仓库中，我们提供了一个 PyTorch 实现，用于训练和评估 OpenFlamingo 模型。我们还提供了一个经过训练的初始 OpenFlamingo 9B 模型，该模型是在一个新的 Multimodal C4 数据集上训练的（即将推出）。有关详细信息，请参阅我们的博客文章。
 GitHub：https://github.com/mlfoundations/open_flamingo
+
 #06
 
 FLAN（Google）
@@ -242,6 +263,7 @@ Flan-UL2
 这是一个基于 T5 架构的编码器 - 解码器模型，名为 Flan-UL2。它使用了去年早些时候发布的 UL2 模型相同的配置，并使用了 “Flan” 提示微调和数据集合集进行微调。
 Hugging Face：https://huggingface.co/google/flan-ul2
 Review：https://www.youtube.com/watch?v=cMT3RzjawEc
+
 #07
 
 GALACTICA（Meta）
@@ -254,6 +276,7 @@ Galpaca
 这是在 Alpaca 数据集上微调的 30B GALACTICA 模型。
 Hugging Face：https://huggingface.co/GeorgiaTechResearchInstitute/galpaca-30b
 Hugging Face：https://huggingface.co/TheBloke/galpaca-30B-GPTQ-4bit-128g
+
 #08
 
 GLM（General Language Model）
@@ -264,6 +287,7 @@ GLM 是一个通用的语言模型，使用自回归填空目标进行预训练�
 ChatGLM-6B
 ChatGLM-6B 是基于通用语言模型（GLM）框架的开源双语言模型，具有 62 亿个参数。通过量化技术，用户可以在消费级图形卡上进行本地部署（在 INT4 量化级别下仅需要 6GB 的 GPU 内存）。
 GitHub：https://github.com/THUDM/ChatGLM-6B
+
 #09
 
 GPT-J
@@ -284,6 +308,7 @@ GPT4All-J
 此仓库包含了基于 GPT-J 构建的开源助手式大语言模型的演示、数据和训练代码。
 GitHub：https://github.com/nomic-ai/gpt4all
 Review：https://www.youtube.com/watch?v=5icWiTvDQS0
+
 #10
 
 GPT-NeoX
@@ -291,6 +316,7 @@ GPT-NeoX
 该代码库记录了 EleutherAI 在 GPU 上训练大规模语言模型的库。我们目前的框架基于 NVIDIA 的 Megatron 语言模型，并已经添加了 DeepSpeed 的技术以及一些新的优化技巧。我们的目标是将这个仓库作为一个集中且易于访问的地方，汇集大规模自回归语言模型训练技术，并加速大规模训练的研究。
 
 GitHub：https://github.com/EleutherAI/gpt-neox
+
 #11
 
 h2oGPT
@@ -306,6 +332,7 @@ HuggingGPT
 HuggingGPT 是一个协作系统，由 LLM 作为控制器和众多来自 HuggingFace Hub 的专家模型作为协作执行者组成。
 
 GitHub：https://github.com/microsoft/JARVIS
+
 #13
 
 Mosaic ML’s MPT-7B
@@ -315,6 +342,7 @@ MPT-7B 是一款 GPT 风格的模型，是 MosaicML 基础系列中的第一款�
 网站：https://www.mosaicml.com/blog/mpt-7b
 GitHub：https://github.com/mosaicml/llm-foundry#mpt
 Review：https://www.youtube.com/watch?v=NY0bLFqkBL0
+
 #14
 
 Nvidia NeMo（GPT-2B-001）
@@ -322,6 +350,7 @@ Nvidia NeMo（GPT-2B-001）
 GPT-2B-001 是一种基于 transformer 的语言模型。GPT 是指一类类似于 GPT-2 和 3 的 transformer 解码模型，而 2B 则指可训练参数总数（20 亿）。该模型是使用 NeMo 在 1.1T 个标记上进行训练的。
 
 Hugging Face：https://huggingface.co/nvidia/GPT-2B-001
+
 #15
 
 OpenAssistant Models
@@ -331,6 +360,7 @@ OpenAssistant Models
 网站：https://open-assistant.io/
 GitHub：https://github.com/LAION-AI/Open-Assistant
 Hugging Face：https://huggingface.co/OpenAssistant
+
 #16
 
 OpenLLaMA
@@ -338,6 +368,7 @@ OpenLLaMA
 在这个代码库中，我们发布了 Meta AI 的 LLaMA 大语言模型的开源复现版本，采用宽松许可证。在此版本中，我们发布了经过训练的 2000 亿标记的 7B OpenLLaMA 模型的公共预览版。我们提供了预训练的 OpenLLaMA 模型的 PyTorch 和 Jax 权重，以及评估结果和与原始 LLaMA 模型的比较。请继续关注我们的更新。
 
 GitHub：https://github.com/openlm-research/open_llama
+
 #17
 
 Palmyra Base 5B（Writer）
@@ -349,6 +380,7 @@ Hugging Face：https://huggingface.co/Writer/palmyra-base
 Camel 5B
 介绍一下 Camel-5b，它是一个最先进的指令跟随大语言模型，旨在提供卓越的性能和多功能性。Camel-5b 基于 Palmyra-Base 的基础架构进行了优化，专门针对不断增长的先进自然语言处理和理解需求进行了设计。
 Hugging Face：https://huggingface.co/Writer/camel-5b-hf
+
 #18
 
 Polyglot
@@ -370,6 +402,7 @@ Dolly 2.0 是一个使用 EleutherAI Pythia 模型家族作为基础、仅在新
 Hugging Face：https://huggingface.co/databricks
 GitHub：https://github.com/databrickslabs/dolly/tree/master/data
 Review：https://www.youtube.com/watch?v=grEp5jipOtg
+
 #20
 
 Replit-Code
@@ -379,9 +412,8 @@ replit-code-v1-3b 是一个专注于代码补全的 27 亿因果语言模型。�
 Markdown、Java、JavaScript、Python、TypeScript、PHP、SQL、JSX、reStructuredText、Rust、C、CSS、Go、C++、HTML、Vue、Ruby、Jupyter Notebook、R、Shell
 该模型的训练数据集包含总计 1750 亿个标记，重复使用 3 个时代，因此 replit-code-v1-3b 已经在 5250 亿个标记上进行了训练（每个参数大约 195 个标记）。
 Hugging Face：https://huggingface.co/replit/replit-code-v1-3b
-#21
 
-The RWKV Language Model
+#21 The RWKV Language Model
 
 RWKV 是一个可以并行运行的循环神经网络，其性能相当于 Transformer-level 的大语言模型（LLM），名称来自其四个主要参数：R、W、K 和 V，发音为 “RwaKuv”。
 
@@ -390,17 +422,15 @@ ChatRWKV：https://github.com/BlinkDL/ChatRWKV
 Hugging Face Demo：https://huggingface.co/spaces/BlinkDL/ChatRWKV-gradio
 RWKV pip package：https://pypi.org/project/rwkv/
 Review：https://www.youtube.com/watch?v=B3Qa2rRsaXo
-#22
 
-Segment Anything
+#22 Segment Anything
 
 “Segment Anything Model（SAM）”能够根据输入的提示，例如点或框，产生高质量的对象掩模，并可用于生成图像中所有对象的掩模。它已经在一个包含 1100 万张图片和 11 亿个掩模的数据集上进行了训练，并在各种分割任务的零样本情况下表现出强大的性能。
 
 网站：https://ai.facebook.com/blog/segment-anything-foundation-model-image-segmentation/
 GitHub：https://github.com/facebookresearch/segment-anything
-#23
 
-StableLM
+#23 StableLM
 
 StableLM 是一种新的开源语言模型，其 Alpha 版本提供了 30 亿和 70 亿参数版本，之后还会推出 150 亿到 650 亿参数的模型。开发者可以自由地检查、使用和调整我们的 StableLM 基础模型，用于商业或研究目的，但需要遵守 CC BY-SA-4.0 许可协议的条款。
 
@@ -410,25 +440,22 @@ StableLM 是在建立在 The Pile 上的新实验数据集上训练的，数据�
 GitHub：https://github.com/stability-AI/stableLM/
 Hugging Face：https://huggingface.co/spaces/stabilityai/stablelm-tuned-alpha-chat
 Review：https://www.youtube.com/watch?v=0uI7SoMn0Es
-#24
 
-Together’s RedPajama-INCITE 3B and 7B
+#24 Together’s RedPajama-INCITE 3B and 7B
 
 我们发布了基于 RedPajama 数据集训练的第一批模型，包括 3B 和 7B 参数的基础模型，旨在尽可能精准地复制 LLaMA 模型的架构。此外，我们还发布了完全开源的指令调优和对话模型。
 
 网站：https://www.together.xyz/blog/redpajama-models-v1
 Hugging Face：https://huggingface.co/togethercomputer/RedPajama-INCITE-Base-3B-v1
-#25
 
-XGLM
+#25 XGLM
 
 XGLM 模型是在 “Few-shot Learning with Multilingual Language Models” 中提出的。
 
 GitHub：https://github.com/facebookresearch/fairseq/tree/main/examples/xglm
 Hugging Face：https://huggingface.co/docs/transformers/model_doc/xglm
-#26
 
-Other Repositories
+#26 Other Repositories
 
 couchpotato888
 
@@ -444,6 +471,10 @@ GitHub：https://github.com/mbzuai-nlp/LaMini-LM
 Review：https://www.youtube.com/watch?v=TeJrG3juAL4&t=42s
 Teknium
 Hugging Face: https://huggingface.co/teknium
+
+### 参考文献
+
+* [开源大语言模型汇总](https://mp.weixin.qq.com/s/OnBysbgLm-j5cAa1axYWWg)
 
 
 # 大模型应用分析

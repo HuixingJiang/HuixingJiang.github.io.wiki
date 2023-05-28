@@ -11,7 +11,7 @@
     <th width=600>分析点评</th>
 </tr>
 <tr> <!--基座预训练 1 -->
-    <td rowspan="8">基座预训练</td>
+    <td rowspan="10">基座预训练</td>
     <td>缘起</td>
     <td>Transformer</td>
     <td>《Attention is all your need》</td>
@@ -47,6 +47,14 @@
 
 <tr>
     <td rowspan="3">多模态</td>
+    <td>多模态</td>
+    <td>多模态</td>
+</tr>
+<tr>
+    <td>多模态</td>
+    <td>多模态</td>
+</tr>
+<tr>
     <td>多模态</td>
     <td>多模态</td>
 </tr>

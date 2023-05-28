@@ -1,7 +1,7 @@
 # 摘要
 
 
-* **$\color{red} {LLM is all your need!!!}$**
+* $\color{red} {LLM is all your need!!!}$
 
 <table>
 <tr>

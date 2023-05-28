@@ -8,7 +8,7 @@
     <td>方向</td>
     <td>子方向</td>
     <td>主题</td>
-    <td width=600>分析点评</td>
+    <td width=500>分析点评</td>
     <td width=200>参考资料</td>
 </tr>
 <tr>

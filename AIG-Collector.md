@@ -14,15 +14,12 @@
 <tr>
     <td rowspan="10">基座预训练</td>
     <td>简介</td>
-    <td> Transformer </td>
+    <td>缘起</td>
     <td>《Attention is all your need》</td>
-    <td>参考资料</td>
+    <td>![image](https://github.com/HuixingJiang/HuixingJiang.github.io/assets/20833782/8beac432-4c4a-4fbc-b25b-d6a420b93b42)</td>
 </tr>
 
-![image](https://github.com/HuixingJiang/HuixingJiang.github.io/assets/20833782/8beac432-4c4a-4fbc-b25b-d6a420b93b42)
-
 <tr>
-    <td>基座预训练</td>
     <td rowspan="2">网络结构</td>
     <td>GPT</td>
     <td>分析点评</td>

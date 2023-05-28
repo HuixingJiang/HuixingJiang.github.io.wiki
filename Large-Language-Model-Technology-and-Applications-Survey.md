@@ -1,65 +1,75 @@
 # 摘要
 
-* 大模型技术
 
 <table>
 <tr>
-    <td>方向</td>
+    <td>大模型方向</td>
     <td>子方向</td>
     <td>主题</td>
-    <td width=450>分析点评</td>
-    <td width=150>参考资料</td>
+    <td width=600>分析点评</td>
 </tr>
-<tr>
-    <td rowspan="10">基座预训练</td>
+<tr> #基座预训练 1
+    <td rowspan="4">基座预训练</td>
     <td>缘起</td>
     <td>Transformer</td>
     <td>《Attention is all your need》</td>
-    <td>参考资料</td>
 </tr>
 
-<tr>
-    <td rowspan="2">网络结构</td>
-    <td>GPT</td>
-    <td>分析点评</td>
-    <td>参考资料</td>
-</tr>
-<tr>
-    <td>UniLM</td>
-    <td>分析点评</td>
-    <td>参考资料</td>
-</tr>
-
-<tr>
+<tr> #基座预训练 2
     <td rowspan="3">核心技术</td>
     <td>迁移学习</td>
     <td>分析点评</td>
-    <td>参考资料</td>
 </tr>
-<tr>
+<tr> #基座预训练 3
     <td>对比学习</td>
     <td>分析点评</td>
-    <td>参考资料</td>
 </tr>
-<tr>
+<tr> #基座预训练 4
     <td>课程学习</td>
     <td>分析点评</td>
-    <td>参考资料</td>
+</tr>
+
+<tr> #指令精调 1
+    <td rowspan="4">指令精调</td>
+    <td>SFT</td>
+    <td>Prompt</td>
+    <td>self-instruct</td>
+</tr>
+
+<tr> #指令精调 2
+    <td>RLHF</td>
+    <td>RLHF</td>
+    <td>RLHF</td>
+</tr>
+
+<tr> #指令精调 3
+    <td>LongContext</td>
+    <td>LongContext</td>
+    <td>LongContext</td>
+</tr>
+
+<tr> #指令精调 4
+    <td>LongContext</td>
+    <td>LongContext</td>
+    <td>LongContext</td>
+</tr>
+
+
+<tr> #应用技术 1
+    <td rowspan="4">应用技术</td>
+    <td>toolFormer</td>
+    <td>toolFormer</td>
+    <td>toolFormer</td>
+</tr>
+
+<tr> #应用技术 2
+    <td>应用框架</td>
+    <td>longchain</td>
+    <td>longchain</td>
 </tr>
 
 </table>
 
-
-* 大模型应用
-
-<table>
-<tr>
-    <td>方向</td>
-    <td>子方向</td>
-    <td>分析点评</td>
-    <td>参考资料</td>
-</tr>
-</table>
 
 
 # 大模型技术

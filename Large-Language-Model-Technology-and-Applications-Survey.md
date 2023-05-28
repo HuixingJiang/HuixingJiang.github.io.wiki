@@ -45,6 +45,13 @@
     <td>DeepSpeed, ColossalAI, OneFlow, Megatron-LM, FairScale, ParallelFormers, Alpa, Hivemind, Mesh-Tensorflow</td>
 </tr>
 
+<tr>
+    <td rowspan="3">多模态</td>
+    <td>多模态</td>
+    <td>多模态</td>
+</tr>
+
+<!--指令精调 -->
 
 <tr> <!--指令精调 1 -->
     <td rowspan="4">指令精调</td>

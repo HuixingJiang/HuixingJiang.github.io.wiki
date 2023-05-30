@@ -59,29 +59,31 @@
     <td>多模态</td>
 </tr>
 
-<!--指令精调 -->
+<!--指令精调 begin-->
 
-<tr> <!--指令精调 1 -->
-    <td rowspan="4">指令精调</td>
+<tr>
+    <td rowspan="5">指令精调</td>
+    <td rowspan="3">生产者(业务精调)</td>
     <td>SFT</td>
-    <td>Prompt</td>
     <td>self-instruct</td>
 </tr>
-
-<tr> <!--指令精调 2 -->
+<tr>
+    <td>RLHF</td>
+    <td>RLHF</td>
+</tr>
+<tr>
     <td>RLHF</td>
     <td>RLHF</td>
     <td>RLHF</td>
 </tr>
 
-<tr> <!--指令精调 3 -->
-    <td>LongContext</td>
-    <td>LongContext</td>
+<tr>
+    <td rowspan="2">用户</td>
+    <td>Prompt</td>
     <td>LongContext</td>
 </tr>
 
 <tr> <!--指令精调 4 -->
-    <td>LongContext</td>
     <td>LongContext</td>
     <td>LongContext</td>
 </tr>

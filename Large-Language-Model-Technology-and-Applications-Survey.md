@@ -103,17 +103,28 @@
 <!--推理引擎 begin -->
 
 <tr>
-    <td rowspan="2">推理引擎</td>
-    <td>toolFormer</td>
+    <td rowspan="4">推理引擎</td>
+    <td>低资源部署</td>
     <td>toolFormer</td>
     <td>toolFormer</td>
 </tr>
 
 <tr>
-    <td>toolFormer</td>
-    <td>toolFormer</td>
-    <td>toolFormer</td>
+    <td rowspan="3">解码方式</td>
+    <td>自回归式解码/td>
+    <td>auto-regressive decoding， 每步解码只能够产生一个输出 token，并且需要将历史输出内容拼接后重新作为 LLM 的输入，才能进行下一步的解码。</td>
 </tr>
+
+<tr>
+    <td>增量式解码/td>
+    <td>incremental decoding， 将已经解码的 token 对应的 key/value 进行缓存，避免重新计算。但是，这类系统仍然面临两个关键的缺陷：1）由于逐 token 计算的解码范式，算子并行度有限，GPU 硬件资源难以被充分利用；2）当序列过长时，KV-cache 空间消耗过大，有限的 GPU 显存无法承载。</td>
+</tr>
+
+<tr>
+    <td>投机式推理</td>
+    <td>SpecInfer，通过计算代价远低于 LLM 的 “小模型” SSM（Small Speculative Model）替代 LLM 进行投机式地推理（Speculative Inference），每次会试探性地推理多步，将多个 SSM 的推理结果汇聚成一个 Speculated Token Tree，交由 LLM 进行验证，通过高效的树形解码算子实现并行化推理，验证通过的路径将会作为模型的推理结果序列，进行输出。</td>
+</tr>
+
 
 <!--推理引擎 end -->
 

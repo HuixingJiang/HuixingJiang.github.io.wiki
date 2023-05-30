@@ -100,6 +100,22 @@
     <td>longchain</td>
 </tr>
 
+<!--推理引擎 begin -->
+
+<tr>
+    <td rowspan="2">推理引擎</td>
+    <td>toolFormer</td>
+    <td>toolFormer</td>
+    <td>toolFormer</td>
+</tr>
+
+<tr>
+    <td>toolFormer</td>
+    <td>toolFormer</td>
+    <td>toolFormer</td>
+</tr>
+
+<!--推理引擎 end -->
 
 <tr> <!--开源模型 1-->
     <td rowspan="2">开源模型</td>

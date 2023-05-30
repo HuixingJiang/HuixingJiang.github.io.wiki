@@ -10,37 +10,39 @@
     <th>主题</th>
     <th width=600>分析点评</th>
 </tr>
-<tr> <!--基座预训练 1 -->
-    <td rowspan="10">基座预训练</td>
+
+<!--预训练 begin-->
+<tr> 
+    <td rowspan="10">预训练</td>
     <td>缘起</td>
     <td>Transformer</td>
     <td>《Attention is all your need》</td>
 </tr>
 
-<tr> <!--基座预训练 2 -->
+<tr> 
     <td rowspan="3">核心技术</td>
     <td>迁移学习</td>
     <td>分析点评</td>
 </tr>
-<tr> <!--基座预训练 3 -->
+<tr> 
     <td>对比学习</td>
     <td>分析点评</td>
 </tr>
-<tr> <!--基座预训练 4 -->
+<tr> 
     <td>课程学习</td>
     <td>分析点评</td>
 </tr>
 
-<tr> <!--基座预训练 5 -->
+<tr> 
     <td rowspan="3">大模型训练</td>
     <td>训练范式</td>
     <td>数据并行、模型并行</td>
 </tr>
-<tr> <!--基座预训练 6 -->
+<tr> 
     <td>优化增强方法</td>
     <td>ZeRO, Sharded DDP</td>
 </tr>
-<tr> <!--基座预训练 7 -->
+<tr> 
     <td>主流框架</td>
     <td>DeepSpeed, ColossalAI, OneFlow, Megatron-LM, FairScale, ParallelFormers, Alpa, Hivemind, Mesh-Tensorflow</td>
 </tr>
@@ -58,6 +60,8 @@
     <td>多模态</td>
     <td>多模态</td>
 </tr>
+<!--预训练 end-->
+
 
 <!--指令精调 begin-->
 
@@ -86,7 +90,6 @@
     <td>LongContext</td>
     <td>LongContext</td>
 </tr>
-
 <!--指令精调 end-->
 
 
@@ -102,6 +105,22 @@
     <td>longchain</td>
     <td>longchain</td>
 </tr>
+
+<!--评估 begin-->
+<tr> 
+    <td rowspan="2">评估</td>
+    <td>评估</td>
+    <td>评估</td>
+    <td>评估</td>
+</tr>
+
+<tr> 
+    <td>评估</td>
+    <td>评估</td>
+    <td>评估</td>
+</tr>
+<!--评估 end-->
+
 
 <!--推理引擎 begin -->
 

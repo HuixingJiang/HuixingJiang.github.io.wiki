@@ -63,7 +63,7 @@
 
 <tr>
     <td rowspan="5">指令精调</td>
-    <td rowspan="3">生产者(业务精调)</td>
+    <td rowspan="3">生产者</td>
     <td>SFT</td>
     <td>self-instruct</td>
 </tr>
@@ -74,7 +74,6 @@
 <tr>
     <td>RLHF</td>
     <td>RLHF</td>
-    <td>RLHF</td>
 </tr>
 
 <tr>
@@ -83,10 +82,12 @@
     <td>LongContext</td>
 </tr>
 
-<tr> <!--指令精调 4 -->
+<tr>
     <td>LongContext</td>
     <td>LongContext</td>
 </tr>
+
+<!--指令精调 end-->
 
 
 <tr> <!--应用技术 1 -->
@@ -148,6 +149,10 @@
 
 
 # 大模型技术
+
+
+## 指令精调-用户-CoT
+参考：https://mp.weixin.qq.com/s/s9NRgqbtbPRgDwAigMuPPQ
 
 
 ## 推理引擎-投机式推理
